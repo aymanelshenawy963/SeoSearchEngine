@@ -1,0 +1,33 @@
+<div class="container">
+
+  <h1>SEO Search Engine</h1>
+
+  <input type="text" [(ngModel)]="query" placeholder="Search...">
+
+  <button (click)="search()">
+    Search
+  </button>
+
+  <hr>
+
+  <div *ngFor="let item of results">
+
+    <h3>{{ item.title }}</h3>
+
+    <a [href]="item.url" target="_blank" (click)="updateVisit(item.id)">
+      {{ item.url }}
+    </a>
+
+
+
+    <p>{{ item.description }}</p>
+
+    <small>
+      Visits: {{ item.visitCount }}
+    </small>
+
+    <hr>
+
+  </div>
+
+</div>
