@@ -1,0 +1,6 @@
+@SeoSearchEngine.API_HostAddress = http://localhost:5031
+
+GET {{SeoSearchEngine.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
